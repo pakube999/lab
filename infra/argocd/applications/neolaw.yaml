@@ -14,5 +14,5 @@ spec:
     namespace: neolaw
   syncPolicy:
     automated:
-      prune: false
+      prune: true
       selfHeal: true
