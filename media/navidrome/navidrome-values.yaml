@@ -11,7 +11,6 @@ persistence:
     path: /volume1/Home Media/Music
     globalMounts:
       - path: /Music
-        subPath: Music
         readOnly: true
 initContainers:
   - name: wait-for-nas
@@ -20,19 +19,19 @@ initContainers:
       - sh
       - -c
       - |
-        until [ "$(ls -A /Music)" ]; do
+        until [ "$(ls -A /music)" ]; do
           echo "Waiting for NAS mount to be ready..."
           sleep 5
         done
         echo "NAS mount confirmed, starting Navidrome"
     volumeMounts:
       - name: music
-        mountPath: /Music
+        mountPath: /music
 
 env:
   TZ: BST
   ND_ENABLETRANSCODINGCONFIG: "true"
-  ND_MUSICFOLDER: /Music        # fixed: was /music (lowercase), mount is /Music
+  ND_MUSICFOLDER: /music        # fixed: was /music (lowercase), mount is /Music
   ND_AGENTS: "lastfm,spotify"
   ND_SCANNER_PURGEMISSING: "missing"
 
