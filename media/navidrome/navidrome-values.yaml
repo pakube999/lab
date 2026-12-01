@@ -13,12 +13,9 @@ persistence:
       - path: /Music
         subPath: Music
         readOnly: true
-
 initContainers:
-  wait-for-nas:
-    image:
-      repository: busybox
-      tag: latest
+  - name: wait-for-nas
+    image: busybox:latest
     command:
       - sh
       - -c
