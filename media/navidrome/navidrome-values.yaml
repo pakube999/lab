@@ -35,7 +35,7 @@ env:
   ND_ENABLETRANSCODINGCONFIG: "true"
   ND_MUSICFOLDER: /Music        # fixed: was /music (lowercase), mount is /Music
   ND_AGENTS: "lastfm,spotify"
-  ND_SCANNER_PURGEMISSING: "missing"
+  ND_SCANNER_PURGEMISSING: "never"
 
 envFrom:
   - secretRef:
