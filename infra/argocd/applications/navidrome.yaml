@@ -9,7 +9,7 @@ spec:
   sources:
     - repoURL: https://djjudas21.github.io/charts/
       chart: navidrome
-      targetRevision: 6.8.7
+      targetRevision: 6.8.8
       helm:
         valueFiles:
           - $values/media/navidrome/navidrome-values.yaml

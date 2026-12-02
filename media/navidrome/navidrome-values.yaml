@@ -12,8 +12,9 @@ persistence:
     globalMounts:
       - path: /Music
         readOnly: true
+
 initContainers:
-  - name: wait-for-nas
+  wait-for-nas:
     image: busybox:latest
     command:
       - sh
@@ -33,7 +34,7 @@ env:
   ND_ENABLETRANSCODINGCONFIG: "true"
   ND_MUSICFOLDER: /music        # fixed: was /music (lowercase), mount is /Music
   ND_AGENTS: "lastfm,spotify"
-  ND_SCANNER_PURGEMISSING: "missing"
+  ND_SCANNER_PURGEMISSING: "never"
 
 envFrom:
   - secretRef:
