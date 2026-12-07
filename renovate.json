@@ -18,6 +18,10 @@
     {
       "matchPackageNames": ["ghcr.io/immich-app/immich-charts/immich/immich"],
       "enabled": false
+    },
+    {
+      "matchPackageNames": ["git@github.com:pakube999/neolaw.git"],
+      "enabled": false
     }
   ]
 }
