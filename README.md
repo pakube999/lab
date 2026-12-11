@@ -4,7 +4,7 @@
 
 ![Helm Validate](https://github.com/pakube999/lab/actions/workflows/helm-lint.yaml/badge.svg)
 [![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://github.com/renovatebot/renovate)
-[![Betterleaks](https://github.com/pakube999/lab/actions/workflows/betterleaks.yaml/badge.svg)](https://github.com/pakube999/lab/actions/workflows/betterleaks.yaml)
+[![Betterleaks](https://img.shields.io/badge/betterleaks-pre--commit-brightgreen)](https://github.com/pakube999/lab/blob/main/.pre-commit-config.yaml)
 
 A self-hosted Kubernetes cluster (K3s) built as a hands-on learning environment for
 DevOps and platform engineering — infrastructure, observability, GitOps, and
