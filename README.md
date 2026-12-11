@@ -31,6 +31,7 @@ self-hosted applications, all managed as code.
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gitleaks-CC0000?style=for-the-badge&logoColor=white" />
 </p>
 
 ---
